@@ -1,0 +1,48 @@
+2025-10-30 17:36:53 [ERROR]: ValidationError: "username" is required
+2025-10-30 17:36:53 [ERROR]: CustomError: Validation error
+    at registerUser (E:\UpLift\TypeScript-Quick-Live-Voting-Widget\src\controllers\auth.controller.ts:17:13)
+    at Layer.handleRequest (E:\UpLift\TypeScript-Quick-Live-Voting-Widget\node_modules\router\lib\layer.js:152:17)
+    at next (E:\UpLift\TypeScript-Quick-Live-Voting-Widget\node_modules\router\lib\route.js:157:13)
+    at Route.dispatch (E:\UpLift\TypeScript-Quick-Live-Voting-Widget\node_modules\router\lib\route.js:117:3)
+    at handle (E:\UpLift\TypeScript-Quick-Live-Voting-Widget\node_modules\router\index.js:435:11)
+    at Layer.handleRequest (E:\UpLift\TypeScript-Quick-Live-Voting-Widget\node_modules\router\lib\layer.js:152:17)
+    at E:\UpLift\TypeScript-Quick-Live-Voting-Widget\node_modules\router\index.js:295:15
+    at processParams (E:\UpLift\TypeScript-Quick-Live-Voting-Widget\node_modules\router\index.js:582:12)
+    at next (E:\UpLift\TypeScript-Quick-Live-Voting-Widget\node_modules\router\index.js:291:5)
+    at Function.handle (E:\UpLift\TypeScript-Quick-Live-Voting-Widget\node_modules\router\index.js:186:3)
+2025-10-30 17:37:12 [ERROR]: ValidationError: Password must contain at least one letter and one number
+2025-10-30 17:37:12 [ERROR]: CustomError: Validation error
+    at registerUser (E:\UpLift\TypeScript-Quick-Live-Voting-Widget\src\controllers\auth.controller.ts:17:13)
+    at Layer.handleRequest (E:\UpLift\TypeScript-Quick-Live-Voting-Widget\node_modules\router\lib\layer.js:152:17)
+    at next (E:\UpLift\TypeScript-Quick-Live-Voting-Widget\node_modules\router\lib\route.js:157:13)
+    at Route.dispatch (E:\UpLift\TypeScript-Quick-Live-Voting-Widget\node_modules\router\lib\route.js:117:3)
+    at handle (E:\UpLift\TypeScript-Quick-Live-Voting-Widget\node_modules\router\index.js:435:11)
+    at Layer.handleRequest (E:\UpLift\TypeScript-Quick-Live-Voting-Widget\node_modules\router\lib\layer.js:152:17)
+    at E:\UpLift\TypeScript-Quick-Live-Voting-Widget\node_modules\router\index.js:295:15
+    at processParams (E:\UpLift\TypeScript-Quick-Live-Voting-Widget\node_modules\router\index.js:582:12)
+    at next (E:\UpLift\TypeScript-Quick-Live-Voting-Widget\node_modules\router\index.js:291:5)
+    at Function.handle (E:\UpLift\TypeScript-Quick-Live-Voting-Widget\node_modules\router\index.js:186:3)
+2025-10-31 10:24:15 [ERROR]: ValidationError: "username" is required
+2025-10-31 10:24:15 [ERROR]: CustomError: Validation error
+    at registerUser (E:\UpLift\TypeScript-Quick-Live-Voting-Widget\src\controllers\auth.controller.ts:17:13)
+    at Layer.handleRequest (E:\UpLift\TypeScript-Quick-Live-Voting-Widget\node_modules\router\lib\layer.js:152:17)
+    at next (E:\UpLift\TypeScript-Quick-Live-Voting-Widget\node_modules\router\lib\route.js:157:13)
+    at Route.dispatch (E:\UpLift\TypeScript-Quick-Live-Voting-Widget\node_modules\router\lib\route.js:117:3)
+    at handle (E:\UpLift\TypeScript-Quick-Live-Voting-Widget\node_modules\router\index.js:435:11)
+    at Layer.handleRequest (E:\UpLift\TypeScript-Quick-Live-Voting-Widget\node_modules\router\lib\layer.js:152:17)
+    at E:\UpLift\TypeScript-Quick-Live-Voting-Widget\node_modules\router\index.js:295:15
+    at processParams (E:\UpLift\TypeScript-Quick-Live-Voting-Widget\node_modules\router\index.js:582:12)
+    at next (E:\UpLift\TypeScript-Quick-Live-Voting-Widget\node_modules\router\index.js:291:5)
+    at Function.handle (E:\UpLift\TypeScript-Quick-Live-Voting-Widget\node_modules\router\index.js:186:3)
+2025-10-31 10:24:21 [ERROR]: ValidationError: "username" is required
+2025-10-31 10:24:21 [ERROR]: CustomError: Validation error
+    at registerUser (E:\UpLift\TypeScript-Quick-Live-Voting-Widget\src\controllers\auth.controller.ts:17:13)
+    at Layer.handleRequest (E:\UpLift\TypeScript-Quick-Live-Voting-Widget\node_modules\router\lib\layer.js:152:17)
+    at next (E:\UpLift\TypeScript-Quick-Live-Voting-Widget\node_modules\router\lib\route.js:157:13)
+    at Route.dispatch (E:\UpLift\TypeScript-Quick-Live-Voting-Widget\node_modules\router\lib\route.js:117:3)
+    at handle (E:\UpLift\TypeScript-Quick-Live-Voting-Widget\node_modules\router\index.js:435:11)
+    at Layer.handleRequest (E:\UpLift\TypeScript-Quick-Live-Voting-Widget\node_modules\router\lib\layer.js:152:17)
+    at E:\UpLift\TypeScript-Quick-Live-Voting-Widget\node_modules\router\index.js:295:15
+    at processParams (E:\UpLift\TypeScript-Quick-Live-Voting-Widget\node_modules\router\index.js:582:12)
+    at next (E:\UpLift\TypeScript-Quick-Live-Voting-Widget\node_modules\router\index.js:291:5)
+    at Function.handle (E:\UpLift\TypeScript-Quick-Live-Voting-Widget\node_modules\router\index.js:186:3)
